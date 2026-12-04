@@ -11,8 +11,8 @@ LABEL maintainer="thelamer"
 
 # title
 ENV TITLE=QDirStat \
-    NO_GAMEPAD=true \
-    PIXELFLUX_WAYLAND=true
+    PIXELFLUX_WAYLAND=true \
+    SELKIES_WM_BUTTONS="maximize,close"
 
 RUN \
   echo "**** add icon ****" && \
@@ -51,10 +51,6 @@ RUN \
   qmake6 && \
   make && \
   make install && \
-  echo "**** openbox tweaks ****" && \
-  sed -i \
-    's/NLIMC/NLMC/g' \
-    /etc/xdg/openbox/rc.xml && \
   printf "Linuxserver.io version: ${VERSION}\nBuild-date: ${BUILD_DATE}" > /build_version && \
   echo "**** cleanup ****" && \
   apt-get purge -y --autoremove \

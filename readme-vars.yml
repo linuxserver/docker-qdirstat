@@ -107,6 +107,7 @@ init_diagram: |
   "qdirstat:latest" <- Base Images
 # changelog
 changelogs:
+  - {date: "04.12.26:", desc: "Changes for Selkies 2.3.0 and built in window manager."}
   - {date: "19.04.26:", desc: "Rebase to resolute."}
   - {date: "04.04.26:", desc: "Make Wayland default disable with PIXELFLUX_WAYLAND=false."}
   - {date: "18.01.26:", desc: "Update build logic for Qt6 and version 2.0."}
